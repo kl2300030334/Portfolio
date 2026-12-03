@@ -1,7 +1,7 @@
-import Info from "../../components/info"
+import Info from "../../components/Info"
 import Cv from '../../pdf/sai-cv.pdf'
 import { RiDownload2Line } from "react-icons/ri";
-import Stats from "../../components/stats";
+import Stats from "../../components/Stats";
 import { skill } from "../../Data";
 import SkillsItem from "../../components/SkillsItem";
 import { resume } from "../../Data";
