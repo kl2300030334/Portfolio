@@ -1,17 +1,18 @@
 import { FaHome, FaUser, FaFolderOpen, FaEnvelopeOpen } from 'react-icons/fa';
 import { RiBriefcase4Fill, RiGraduationCapFill } from 'react-icons/ri';
+
 import skillsImg1 from './assets/html-logo.svg';
 import skillsImg2 from './assets/css-logo.svg';
 import skillsImg3 from './assets/javascript-logo.svg';
 import skillsImg4 from './assets/react-logo.svg';
 import skillsImg5 from './assets/Spring.png';
-import skillsImg10 from './assets/sql.png'
-import skillsImg12 from './assets/skillImg12.png';
 import skillsImg6 from './assets/figma-logo.svg';
 import skillsImg7 from './assets/sketch-logo.svg';
 import skillsImg8 from './assets/adobe-xd-logo.svg';
 import skillsImg9 from './assets/adobe-photoshop-logo.svg';
+import skillsImg10 from './assets/sql.png';
 import skillsImg11 from './assets/skillimg11.jpg';
+import skillsImg12 from './assets/skillimg12.png';
 
 import projectImg1 from './assets/project-1.png';
 import projectImg2 from './assets/project-2.png';
@@ -26,6 +27,7 @@ import Theme4 from './assets/magenta.png';
 import Theme5 from './assets/yellowgreen.png';
 import Theme6 from './assets/orange.png';
 import Theme7 from './assets/yellow.png';
+
 
 export const links = [
   {
