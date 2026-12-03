@@ -1,7 +1,7 @@
 import Profile from'../../assets/home.jpg';
 import { Link } from 'react-router';
 import { RiArrowRightLine } from "react-icons/ri";
-import './home.css';
+import './Home.css';
 const home = () => {
   return (
   <section className='home-container grid'>
