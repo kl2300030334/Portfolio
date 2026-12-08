@@ -58,6 +58,10 @@ button{
   font-weight: var(--weight-500);
 
 }
+html,
+body{
+  overflow-x: hidden;
+}
 body{
   background-color: var(--body-color);
   color: var(--text-color);
@@ -159,19 +163,85 @@ img{
 
 /*=============== BREAKPOINTS ===============*/
 /* For large devices */
-@media screen and (max-width: 1400px) {}
+@media screen and (max-width: 1400px) {
+  .container {
+    max-width: calc(100% - 11rem);
+  }
+}
 
-@media screen and (max-width: 1200px) {}
+@media screen and (max-width: 1200px) {
+  :root {
+    --h1-font-size: 2.75rem;
+    --h2-font-size: 2.25rem;
+    --h3-font-size: 1.35rem;
+  }
+
+  .section-title {
+    margin-bottom: 3.5rem;
+  }
+}
 
 /* For medium devices */
-@media screen and (max-width: 1024px) {}
+@media screen and (max-width: 1024px) {
+  .container {
+    max-width: 760px;
+  }
 
-@media screen and (max-width: 768px) {}
+  .section {
+    padding-block: 3.5rem;
+  }
+
+  .section-title {
+    margin-bottom: 3rem;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  :root {
+    --h1-font-size: 2.25rem;
+    --h2-font-size: 1.85rem;
+    --h3-font-size: 1.25rem;
+    --large-font-size: 1.125rem;
+    --normal-font-size: 0.938rem;
+    --small-font-size: 0.813rem;
+    --smaller-font-size: 0.75rem;
+  }
+
+  .container {
+    max-width: 100%;
+    padding-inline: 1.25rem;
+  }
+
+  .section {
+    padding-block: 3rem 2.5rem;
+  }
+
+  .section-title {
+    margin-bottom: 2.5rem;
+  }
+}
 
 /* For small devices */
-@media screen and (max-width: 540px) {}
+@media screen and (max-width: 540px) {
+  .button {
+    padding: 1rem 3.75rem 1rem 1.5rem;
+  }
 
-@media screen and (max-width: 420px) {}
+  .button-icon {
+    font-size: 1.25rem;
+  }
+}
+
+@media screen and (max-width: 420px) {
+  :root {
+    --h1-font-size: 1.9rem;
+    --h2-font-size: 1.6rem;
+  }
+
+  .container {
+    padding-inline: 1rem;
+  }
+}
 
 
 

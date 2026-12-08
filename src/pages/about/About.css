@@ -10,13 +10,19 @@
 }
 .section-subtitle{
     font-size: var(--h3-font-size);
-    font-size: var(--weight-700);
+    font-weight: var(--weight-700);
     margin-bottom: 3rem;
 }
 
 .info-list{
     row-gap: 1.25rem;
     margin-bottom: 2.25rem;
+}
+
+.info-item,
+.stats-box,
+.resume-item{
+    min-width: 0;
 }
 
 .info-title,
@@ -167,4 +173,110 @@
 
 .resume-description{
     font-size: var(--small-font-size);
+}
+
+/*=============== BREAKPOINTS ===============*/
+@media screen and (max-width: 1200px) {
+    .skills-container {
+        column-gap: 4rem;
+    }
+}
+
+@media screen and (max-width: 1024px) {
+    .about-container,
+    .skills-container,
+    .resume-container {
+        grid-template-columns: 1fr;
+        row-gap: 3rem;
+    }
+
+    .skills-title {
+        margin-bottom: 2.5rem;
+    }
+
+    .skills-items {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 2rem 1.5rem;
+    }
+
+    .separator {
+        margin: 4rem auto;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .section-subtitle {
+        margin-bottom: 2rem;
+    }
+
+    .skills-items {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem 1.25rem;
+    }
+
+    .stats {
+        gap: 1.25rem;
+    }
+
+    .stats-box {
+        padding: 1.25rem 1.5rem;
+    }
+
+    .stats-title {
+        padding-left: 2.25rem;
+    }
+
+    .stats-title::before {
+        width: 24px;
+    }
+
+    .separator {
+        margin: 3.25rem auto;
+    }
+}
+
+@media screen and (max-width: 540px) {
+    .info-list {
+        grid-template-columns: 1fr;
+        row-gap: 1rem;
+    }
+
+    .info-description {
+        word-break: break-word;
+    }
+
+    .stats {
+        gap: 1rem;
+    }
+
+    .stats-box {
+        padding: 1rem 1.15rem;
+    }
+
+    .resume-group {
+        row-gap: 2.25rem;
+    }
+
+    .resume-item {
+        padding-left: 3rem;
+    }
+
+    .resume-item::before {
+        inset: 0 auto 0 1.05rem;
+    }
+
+    .resume-icon {
+        width: 34px;
+        font-size: var(--normal-font-size);
+    }
+
+    .resume-subtitle span {
+        display: inline-block;
+    }
+}
+
+@media screen and (max-width: 420px) {
+    .stats {
+        grid-template-columns: 1fr;
+    }
 }

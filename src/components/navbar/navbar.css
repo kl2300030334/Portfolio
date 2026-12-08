@@ -65,3 +65,113 @@ background-color: var(--first-color);
 .nav-toggle{
     display: none;
 }
+
+/*=============== BREAKPOINTS ===============*/
+@media screen and (max-width: 1024px) {
+    .nav {
+        position: static;
+    }
+
+    .nav-menu {
+        position: fixed;
+        inset: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background-color: var(--container-color);
+        padding: 5rem 2rem 2rem;
+        transition: left 0.3s ease;
+        z-index: 1000;
+        overflow-y: auto;
+    }
+
+    .show-menu {
+        left: 0;
+    }
+
+    .nav-list {
+        row-gap: 0.75rem;
+    }
+
+    .nav-link {
+        width: 100%;
+        height: auto;
+        border-radius: 0;
+        background-color: transparent;
+        display: flex;
+        align-items: center;
+        column-gap: 1.25rem;
+        padding-block: 1rem;
+        border-bottom: 1px solid var(--border-color);
+    }
+
+    .nav-link:hover,
+    .active-nav {
+        background-color: transparent;
+    }
+
+    .nav-icon {
+        font-size: 1.25rem;
+        flex-shrink: 0;
+    }
+
+    .nav-name {
+        position: static;
+        opacity: 1;
+        visibility: visible;
+        background-color: transparent;
+        height: auto;
+        padding-inline: 0;
+        border-radius: 0;
+        color: var(--title-color);
+        font-size: var(--large-font-size);
+        z-index: auto;
+    }
+
+    .nav-link:hover .nav-icon,
+    .nav-link:hover .nav-name,
+    .active-nav .nav-icon,
+    .active-nav .nav-name {
+        color: var(--first-color);
+    }
+
+    .nav-close,
+    .nav-toggle {
+        display: grid;
+        place-items: center;
+        position: fixed;
+        top: 1.25rem;
+        right: 1.25rem;
+        width: 44px;
+        height: 44px;
+        border-radius: 0.5rem;
+        cursor: pointer;
+        color: var(--title-color);
+    }
+
+    .nav-toggle {
+        background-color: var(--container-color);
+        font-size: 1.5rem;
+        z-index: 900;
+        box-shadow: 0 2px 10px hsla(var(--hue), 4%, 10%, 0.12);
+    }
+
+    .nav-close {
+        position: absolute;
+        font-size: 1.75rem;
+    }
+}
+
+@media screen and (max-width: 540px) {
+    .nav-menu {
+        padding: 4.5rem 1.5rem 2rem;
+    }
+
+    .nav-toggle,
+    .nav-close {
+        top: 1rem;
+        right: 1rem;
+        width: 40px;
+        height: 40px;
+    }
+}

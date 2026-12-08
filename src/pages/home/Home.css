@@ -50,3 +50,81 @@
     top: -12%;
     left: -12%;
 }
+
+/*=============== BREAKPOINTS ===============*/
+@media screen and (max-width: 1400px) {
+    .home-container {
+        gap: 2rem 5rem;
+        padding-right: 6.5rem;
+    }
+}
+
+@media screen and (max-width: 1200px) {
+    .home-container {
+        gap: 2rem 3.5rem;
+    }
+
+    .home-title {
+        padding-left: 3.5rem;
+    }
+
+    .home-title::before {
+        width: 32px;
+    }
+}
+
+@media screen and (max-width: 1024px) {
+    .home-container {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        align-content: center;
+        text-align: center;
+        gap: 2rem;
+        padding: 4.5rem 2rem 3rem;
+    }
+
+    .home-img {
+        width: 270px;
+        height: 270px;
+        border-radius: 50%;
+        object-position: top center;
+        border: 4px solid var(--container-color);
+        box-shadow: 0 0 0 3px var(--first-color);
+    }
+
+    .home-title {
+        padding-left: 0;
+    }
+
+    .home-title::before {
+        display: none;
+    }
+
+    .home-description {
+        margin-inline: auto;
+        margin-block: 1.25rem 2rem;
+    }
+
+    .color-block {
+        display: none;
+    }
+}
+
+@media screen and (max-width: 540px) {
+    .home-container {
+        padding: 4.5rem 1.25rem 2.5rem;
+        gap: 1.5rem;
+    }
+
+    .home-img {
+        width: 220px;
+        height: 220px;
+    }
+}
+
+@media screen and (max-width: 420px) {
+    .home-img {
+        width: 190px;
+        height: 190px;
+    }
+}

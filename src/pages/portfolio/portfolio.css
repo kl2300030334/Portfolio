@@ -8,7 +8,7 @@
     background-color: var(--container-color);
     padding: 1.5rem;
     border-radius: 1.5rem;
-
+    min-width: 0;
 }
 .portfolio-img-wrapper{
     border-radius: 1.25rem;
@@ -16,6 +16,7 @@
     display: block;
 }
 .portfolio-img{
+    width: 100%;
     transition: transform 0.3s ease;
 }
 .portfolio-card:hover .portfolio-img{
@@ -58,4 +59,27 @@
 }
 .link-icon{
     font-size: 1.25rem;
+}
+
+/*=============== BREAKPOINTS ===============*/
+@media screen and (max-width: 1200px) {
+    .portfolio-container {
+        gap: 1.5rem;
+    }
+}
+
+@media screen and (max-width: 1024px) {
+    .portfolio-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 640px) {
+    .portfolio-container {
+        grid-template-columns: 1fr;
+    }
+
+    .portfolio-card {
+        padding: 1.25rem;
+    }
 }
