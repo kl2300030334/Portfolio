@@ -66,6 +66,15 @@ body{
   background-color: var(--body-color);
   color: var(--text-color);
 }
+.light-theme body{
+  background-image:
+    linear-gradient(hsla(var(--hue), 4%, 99%, 0.68), hsla(var(--hue), 4%, 99%, 0.68)),
+    url('https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1920&q=80');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
 h1,
 h2,
 h3{
@@ -183,6 +192,10 @@ img{
 
 /* For medium devices */
 @media screen and (max-width: 1024px) {
+  .light-theme body {
+    background-attachment: scroll;
+  }
+
   .container {
     max-width: 760px;
   }
