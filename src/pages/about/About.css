@@ -205,6 +205,14 @@
 }
 
 @media screen and (max-width: 768px) {
+    .about-info {
+        text-align: center;
+    }
+
+    .info-list {
+        justify-items: center;
+    }
+
     .section-subtitle {
         margin-bottom: 2rem;
     }
